@@ -29,7 +29,7 @@
 <div id="mcpDetected" class="mcp-detected" hidden>
  <div class="field"><label for="mcpName">Aplicación detectada</label><input id="mcpName" readonly></div>
  <div class="field"><label for="mcpDescription">Descripción</label><textarea id="mcpDescription" rows="3" readonly></textarea></div>
- <button class="primary" id="mcpContinue" type="button">Continuar</button>
+ <div class="row-actions"><button class="primary" id="mcpContinue" type="button">Continuar</button><button class="primary" id="mcpSaveEdit" type="button" hidden>Guardar cambios</button><button class="ghost" id="mcpCancelEdit" type="button" hidden>Cancelar</button></div>
 </div>
 <div id="mcpStepToken" hidden>
  <div class="field"><label for="mcpToken">Token privado (Bearer)</label><input id="mcpToken" type="password" autocomplete="new-password" placeholder="Pega aquí tu token privado"><small>Se conserva solo en la memoria de esta sesión. No se guarda en GitHub ni en el historial de chats.</small></div>
